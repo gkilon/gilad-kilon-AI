@@ -22,12 +22,12 @@ export const handler: Handler = async (event) => {
     '<meta name="twitter:description" content="' + description + '">';
 
   const html = indexHtml
-    .replace(/<title>[^<]*<\\/title>/, '<title>' + title + '</title>')
+    .replace(/<title>[^<]*<\/title>/, '<title>' + title + '</title>')
     .replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + title + '">')
     .replace(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + description + '">')
     .replace(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="https://kilon-consulting.com/obt">')
-    .replace(/\\s*<meta\\s+(?:property|name)=["'](?:og:image(?::(?:alt|width|height))?|twitter:image)["'][^>]*>/gi, '')
-    .replace('</head>', twitterTags + '\\n</head>');
+    .replace(/\s*<meta\s+(?:property|name)=["'](?:og:image(?::(?:alt|width|height))?|twitter:image)["'][^>]*>/gi, '')
+    .replace('</head>', twitterTags + '\n</head>');
 
   return {
     statusCode: 200,
