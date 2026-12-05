@@ -16,12 +16,10 @@ export const handler: Handler = async (event) => {
 
   const title = 'Feedback Boost | ממשוב לשינוי התנהגותי';
   const description = 'תוכנית פיתוח ממוקדת בת שלושה מפגשים, שמחברת בין יעדי המשוב לבין שינוי התנהגותי אמיתי בעבודה.';
-  const imageUrl = 'https://kilon-consulting.com/obt.png?v=2';
   const twitterTags =
     '<meta name="twitter:card" content="summary">' +
     '<meta name="twitter:title" content="' + title + '">' +
-    '<meta name="twitter:description" content="' + description + '">' +
-    '<meta name="twitter:image" content="' + imageUrl + '">';
+    '<meta name="twitter:description" content="' + description + '">';
 
   const html = indexHtml
     .replace(/<title>[^<]*<\/title>/, '<title>' + title + '</title>')
